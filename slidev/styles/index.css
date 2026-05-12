@@ -1,0 +1,41 @@
+.slidev-layout.full {
+  padding-left: 0.1rem !important;
+  padding-right: 0.1rem !important;
+  padding-bottom: 0 !important;
+  padding-top: 0 !important;
+}
+
+.slidev-layout.full .container {
+  height: 80%;
+}
+
+
+.slidev-layout {
+  background-color: white !important;
+}
+.cover {
+  background-color: black !important;
+  color: white !important;
+}
+
+@font-face {
+  font-family: "Excalifont";
+  src: url("assets/excalifont.woff2") format("woff2");
+  font-display: swap;
+}
+* {
+  --slidev-theme-primary: black;
+  font-family: "Excalifont", Fallback, sans-serif;
+}
+
+/*#slide-content {
+  background-image: url("assets/maif.png");
+  background-repeat: no-repeat;
+  background-size: 100px 78px;
+  background-position: right 10px top 10px;
+  z-index: 1000;
+}*/
+
+
+
+

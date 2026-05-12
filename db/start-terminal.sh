@@ -1,0 +1,1 @@
+ttyd --url-arg -t disableReconnect=true -t 'theme={"background": "white", "cursor": "black", "foreground": "black", "selectionBackground": "black", "selectionForeground": "white"}' --writable ./db/ttyd.sh
