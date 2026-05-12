@@ -45,6 +45,8 @@ cd ./slidev
 npm run dev
 ```
 
+By default, slides are started on http://localhost:3030
+
 ## Customizing project
 
 ### Slides
