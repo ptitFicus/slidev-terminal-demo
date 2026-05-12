@@ -1,4 +1,4 @@
-# Postgres cli slidev integration
+# slidev terminal demo
 
 This project demonstrate terminal embdeding in slidev slides.
 
